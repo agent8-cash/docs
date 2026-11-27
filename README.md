@@ -18,13 +18,9 @@ Then open `http://localhost:3000`.
 
 ## Deployment
 
-Deployed automatically by Cloudflare Pages on every push to `main`. Build command:
-
-```bash
-curl -sSL https://github.com/rust-lang/mdBook/releases/download/v0.5.4/mdbook-v0.5.4-x86_64-unknown-linux-gnu.tar.gz | tar -xz && ./mdbook build
-```
-
-Build output directory: `book`
+`.github/workflows/deploy.yml` builds this with mdBook and deploys to Cloudflare Pages (project
+`docs`, custom domain `docs.agent8.cash`) on every push to `main`, via `wrangler`. Needs two repo
+secrets: `CLOUDFLARE_API_TOKEN` (Account → Cloudflare Pages: Edit) and `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Refreshing the API reference
 
