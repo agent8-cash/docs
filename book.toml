@@ -1,0 +1,15 @@
+[book]
+title = "agent8.cash Docs"
+description = "Documentation for ETHPayServer — a self-hosted, non-custodial EVM payment processor"
+language = "en"
+src = "src"
+
+[output.html]
+git-repository-url = "https://github.com/agent8-cash/ethpayserver"
+git-repository-icon = "fab-github"
+edit-url-template = "https://github.com/agent8-cash/docs/edit/main/src/{path}"
+default-theme = "light"
+preferred-dark-theme = "navy"
+
+[output.html.search]
+enable = true
